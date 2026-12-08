@@ -1,0 +1,10 @@
+{
+  "id": "DynamicHotbar",
+  "name": "Dynamic Hotbar",
+  "author": "sotf-mods.com",
+  "version": "1.0.0",
+  "description": "Switch between your number key items with the mouse wheel. A clean hotbar fades in at the bottom of the screen while you switch, then gets out of the way.",
+  "loaderVersion": "0.8.6",
+  "type": "Mod",
+  "url": "https://sotf-mods.com/"
+}
